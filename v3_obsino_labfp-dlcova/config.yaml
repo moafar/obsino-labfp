@@ -1,0 +1,115 @@
+SCHEMA_IN:
+  Visit Date: datetime
+  ID: str
+  Last Name: str
+  Middle Name: str
+  First Name: str
+  DOB: datetime
+  Age: float
+  Sex: str
+  Weight: float
+  Height: float
+  ArmSpan: float
+  Race: str
+  BMI: float
+  BSA: float
+  Diagnosis: str
+  Dyspnea: str
+  Cough: str
+  Wheez: str
+  Tbco Prod: str
+  Yrs Smk: float
+  Pks/Day: float
+  Yrs Quit: float
+  Pk Yrs: float
+  Pre Test Comments: str
+  PF Pre DLCOcor (ml/min/mmHg): float
+  PF Pre VA (L): float
+  PF Predicted DLCOcor (ml/min/mmHg): float
+  PF Predicted VA (L): float
+  PF LLN DLCOcor (ml/min/mmHg): float
+  PF LLN VA (L): float
+  PF ULN DLCOcor (ml/min/mmHg): float
+  PF ULN VA (L): float
+  PF %Pred Pre DLCOcor (ml/min/mmHg): float
+  PF %Pred Pre VA (L): float
+  PF SD DLCOcor (ml/min/mmHg): float
+  PF SD VA (L): float
+  Pre DLCO ATS Grades: str
+  Ref Doctor Name: str
+  Ref Doctor First Name: str
+  Ref Doctor Last Name: str
+  Tech Name: str
+  Tech First Name: str
+  Tech Last Name: str
+  Signing Doctor Name: str
+  Signing Doctor First Name: str
+  Signing Doctor Last Name: str
+  Signed: bool
+  Signed Date: datetime
+  Interpretation: str
+  Room: str
+  Humidity: float
+  Temp: float
+  BarPress: float
+  DLCO Test: bool
+
+SCHEMA_OUT:
+  examen_fecha: datetime
+  pte_documento: str
+  pte_apellido: str
+  pte_nombre2: str
+  pte_nombre1: str
+  pte_fecha_nacimiento: datetime
+  pte_edad: float
+  pte_sexo: str
+  pte_peso: float
+  pte_talla: float
+  pte_envergadura: float
+  pte_etnia: str
+  pte_imc: float
+  pte_asc: float
+  pte_dx: str
+  antec_disnea: str
+  antec_tos: str
+  antec_sibilancias: str
+  tabaco_producto: str
+  tabaco_anios_fumando: float
+  tabaco_paquetes_dia: float
+  tabaco_anios_dejado: float
+  tabaco_anios_paquete: float
+  examen_comentarios: str
+  dlcocor_pre: float
+  va_pre: float
+  dlcocor_predicted: float
+  va_predicted: float
+  dlcocor_lln: float
+  va_lln: float
+  dlcocor_uln: float
+  va_uln: float
+  dlcocor_porc_predicted: float
+  va_porc_predicted: float
+  dlcocor_sd: float
+  va_sd: float
+  dlco_ats_grades: str
+  md_nombre_completo: str
+  md_apellidos: str
+  md_nombres: str
+  tec_nombre_completo: str
+  tec_apellidos: str
+  tec_nombres: str
+  firma_nombre_completo: str
+  firma_apellidos: str
+  firma_nombres: str
+  firma_boolean: bool
+  firma_fecha: datetime
+  examen_interpretacion: str
+  sala_nombre: str
+  sala_humedad: float
+  sala_temperatura: float
+  sala_presion: float
+  dlco_test: bool
+  examen_uuid: str
+  examen_migrado: str
+  dlcocor_zscore: float
+  va_zscore: float

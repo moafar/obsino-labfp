@@ -1,0 +1,4 @@
+{
+  "entryPoint": "obsino_labfp_dlcova_etl",
+  "runtime": "python311"
+}

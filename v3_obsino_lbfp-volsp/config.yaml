@@ -1,0 +1,132 @@
+SCHEMA_IN:
+  Visit Date: datetime
+  ID: str
+  Last Name: str
+  Middle Name: str
+  First Name: str
+  DOB: datetime
+  Age: float
+  Sex: str
+  Weight: float
+  Height: float
+  ArmSpan: float
+  Race: str
+  BMI: float
+  BSA: float
+  Diagnosis: str
+  Dyspnea: str
+  Cough: str
+  Wheez: str
+  Tbco Prod: str
+  Yrs Smk: float
+  Pks/Day: float
+  Yrs Quit: float
+  Pk Yrs: float
+  Pre Test Comments: str
+  PF Pre TLC (Pleth) (L): float
+  PF Pre RV (Pleth) (L): float
+  PF Pre RV/TLC (Pleth) (%): float
+  PF Post TLC (Pleth) (L): float
+  PF Post RV (Pleth) (L): float
+  PF Post RV/TLC (Pleth) (%): float
+  PF LLN TLC (Pleth) (L): float
+  PF LLN RV (Pleth) (L): float
+  PF LLN RV/TLC (Pleth) (%): float
+  PF ULN TLC (Pleth) (L): float
+  PF ULN RV (Pleth) (L): float
+  PF ULN RV/TLC (Pleth) (%): float
+  PF Predicted TLC (Pleth) (L): float
+  PF Predicted RV (Pleth) (L): float
+  PF Predicted RV/TLC (Pleth) (%): float
+  PF %Pred Pre TLC (Pleth) (L): float
+  PF %Pred Pre RV (Pleth) (L): float
+  PF %Pred Pre RV/TLC (Pleth) (%): float
+  PF SD TLC (Pleth) (L): float
+  PF SD RV (Pleth) (L): float
+  PF SD RV/TLC (Pleth) (%): float
+  Ref Doctor Name: str
+  Rev Doctor First Name: str
+  Rev Doctor Last Name: str
+  Tech Name: str
+  Tech First Name: str
+  Tech Last Name: str
+  Signing Doctor Name: str
+  Signing Doctor First Name: str
+  Signing Doctor Last Name: str
+  Signed: bool
+  Signed Date: datetime
+  Interpretation: str
+  Room: str
+  Humidity: float
+  Temp: float
+  BarPress: float
+  Pleth Test: bool
+
+SCHEMA_OUT:
+  examen_fecha: datetime
+  pte_documento: str
+  pte_apellido: str
+  pte_nombre2: str
+  pte_nombre1: str
+  pte_fecha_nacimiento: datetime
+  pte_edad: float
+  pte_sexo: str
+  pte_peso: float
+  pte_talla: float
+  pte_envergadura: float
+  pte_etnia: str
+  pte_imc: float
+  pte_asc: float
+  pte_dx: str
+  antec_disnea: str
+  antec_tos: str
+  antec_sibilancias: str
+  tabaco_producto: str
+  tabaco_anios_fumando: float
+  tabaco_paquetes_dia: float
+  tabaco_anios_dejado: float
+  tabaco_anios_paquete: float
+  examen_comentarios: str
+  tlc_pre: float
+  rv_pre: float
+  rv_tlc_pre: float
+  tlc_post: float
+  rv_post: float
+  rv_tlc_post: float
+  tlc_lln: float
+  rv_lln: float
+  rv_tlc_lln: float
+  tlc_uln: float
+  rv_uln: float
+  rv_tlc_uln: float
+  tlc_pred: float
+  rv_pred: float
+  rv_tlc_pred: float
+  tlc_porc_predicted: float
+  rv_porc_predicted: float
+  rv_tlc_porc_predicted: float
+  tlc_sd: float
+  rv_sd: float
+  rv_tlc_sd: float
+  md_nombre_completo: str
+  md_nombres: str
+  md_apellidos: str
+  tec_nombre_completo: str
+  tec_nombres: str
+  tec_apellidos: str
+  firma_nombre_completo: str
+  firma_nombres: str
+  firma_apellidos: str
+  firma_boolean: bool
+  firma_fecha: datetime
+  examen_interpretacion: str
+  sala_nombre: str
+  sala_humedad: float
+  sala_temperatura: float
+  sala_presion: float
+  pleth_test: bool
+  examen_uuid: str
+  examen_migrado: str
+  tlc_zscore: float
+  rv_zscore: float
+  rv_tlc_zscore: float

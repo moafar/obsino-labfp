@@ -1,0 +1,4 @@
+{
+  "entryPoint": "obsino_labfp_espirometria_etl",
+  "runtime": "python311"
+}
