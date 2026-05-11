@@ -1,5 +1,5 @@
 # Ignorar archivos de prueba
-test_files/
+.test_files/
 .venv/
 __pycache__/
 *.pyc

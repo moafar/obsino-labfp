@@ -20,6 +20,7 @@ Este proyecto permite procesar archivos Excel (.XLS) de espirometría, validando
 
 5. **Transformaciones**
    - Elimina filas completamente vacías.
+   - Elimina filas con variables de medición nulas o vacías (fvc_pre", "vef1_pre", "vef1_fvc_pre", "fvc_post" "vef1_post", "vef1_fvc_post")
    - Normaliza los tipos de datos de acuerdo a `SCHEMA_OUT`.
    - Calcula columnas derivadas como UUID, timestamp de migración y z-scores (si hay datos suficientes).
 
