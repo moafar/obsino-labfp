@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## v3.2.1 (2026-05-14)
+
+### Repositorio
+- Se configuró Git para ignorar el contenido generado dentro de `staging/`.
+- Se agregó `staging/.gitkeep` para conservar la carpeta `staging/` en el repositorio incluso cuando esté vacía.
+
+### Dispatcher
+- Se ajustó el dispatcher principal para ejecutar los ETL como módulos Python mediante `python -m`, en lugar de invocar directamente las rutas de los scripts.
+
 ## v3.2.0 (2026-05-11)
 
 ### Espirometría
