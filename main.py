@@ -18,11 +18,11 @@ def main():
     modulo = sys.argv[1]
     args = sys.argv[2:]
     if modulo == "dlcova":
-        subprocess.run([sys.executable, "dlcova/main_dlcova.py"] + args)
+        subprocess.run([sys.executable, "-m", "dlcova.main_dlcova"] + args)
     elif modulo == "espirometria":
-        subprocess.run([sys.executable, "espirometria/main_espirometria.py"] + args)
+        subprocess.run([sys.executable, "-m", "espirometria.main_espirometria"] + args)
     elif modulo == "volsp":
-        subprocess.run([sys.executable, "volsp/main_volsp.py"] + args)
+        subprocess.run([sys.executable, "-m", "volsp.main_volsp"] + args)
     else:
         print(f"Módulo desconocido: {modulo}")
         sys.exit(1)

@@ -1,0 +1,1 @@
+# Keep the staging directory tracked even when it has no generated files.

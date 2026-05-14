@@ -4,3 +4,7 @@
 __pycache__/
 *.pyc
 .env
+
+# Mantener la carpeta staging en el repositorio, pero ignorar su contenido.
+staging/*
+!staging/.gitkeep
